@@ -57,11 +57,7 @@ This would be the file structure for a simple map containing a room (6 brushes) 
 |--------------------------|------|---------------------------------------------|
 | Version                  | int  | Value by default is 1                       |
 | File Tag or Magic Number | int  | Value by default is: `0x4642434E` or "NCFB" |
-| Number of Entities       | int  | The number of entities is the sum of:       |
-|                          |      | - World entity                              |
-|                          |      | - Models                                    |
-|                          |      | - Point-sized entities                      |
-|                          |      | - Entity type definitions                   |
+| Number of Entities       | int  | The number of entities is the sum of: <br>- World entity<br>- Models<br>- Point-sized entities<br>- Entity type definitions |
 
 ## 2. Entity
 
